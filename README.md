@@ -74,12 +74,12 @@ VigilEyes achieves **99.7% accuracy** with **<1% error rate** through:
 
 ### The Secret : Three-Pronged Approach
 
-#### 1️ **Dual-Model Architecture**
+#### 1. **Dual-Model Architecture**
 - **RGB Model**: Optimized for normal lighting (99.73% accuracy)
 - **Grayscale Model**: Optimized for low-light/IR cameras (99.63% accuracy)
 - **Auto-switching**: Based on real-time brightness analysis
 
-#### 2️ **Runtime Validation Layer**
+#### 2. **Runtime Validation Layer**
 ```python
 Model Prediction: "Yawning" (95% confidence)
 Validation Check: Mouth Aspect Ratio = 0.3 (closed!)
@@ -88,7 +88,7 @@ Corrected: "Normal"
 ```
 **Impact**: Reduces false alarms by **60-80%** in real-world use.
 
-#### 3️ **Enhanced Feature Engineering**
+#### 3. **Enhanced Feature Engineering**
 - **12 Features Total** (7 base + 5 custom temporal)
 - **Bidirectional LSTM** - Captures context from past and future
 - **Temporal Dynamics** - Tracks velocity and stability of facial movements
