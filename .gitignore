@@ -1,0 +1,45 @@
+# .gitignore
+
+# Training Data (too large for GitHub)
+*.npy
+*.csv
+
+# Trained Models (too large, share via Google Drive/release)
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Training outputs
+training_results/
+UI_snapshots/
+logs/
+
+# Personal documents
+*.pdf
+*.docx
+*.pptx
+
+# Temporary files
+*.tmp
+*.log
