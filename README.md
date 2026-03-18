@@ -10,8 +10,6 @@
 
 **A next-generation fatigue monitoring system that doesn't just detect drowsiness—it validates and corrects itself in real-time.**
 
-[Quick Start](#-quick-start) • [What Makes It Special](#-what-makes-this-special) • [Results](#-results)
-
 </div>
 
 ---
