@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/tensorflow-2.10+-FF6F00.svg)
 ![Accuracy](https://img.shields.io/badge/accuracy-99.7%25-success.svg)
-![Status](https://img.shields.io/badge/status-production--ready-brightgreen.svg)
+
 
 **A next-generation fatigue monitoring system that doesn't just detect drowsiness—it validates and corrects itself in real-time.**
 
@@ -16,11 +16,11 @@
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
 Most drowsiness detectors have **40-60% false positive rates** and fail in different lighting conditions.
 
-## 💡 Our Solution
+## Our Solution
 
 VigilEyes achieves **99.7% accuracy** with **<1% error rate** through:
 
